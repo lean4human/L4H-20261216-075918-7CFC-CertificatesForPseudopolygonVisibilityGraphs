@@ -1,0 +1,61 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "A triangle is a valid complete graph and its boundary edges are visible by closed containment.",
+      "clause": "model",
+      "conclusion": "The published abstract of O’Rourke and Streinu explicitly concludes NP membership. Gibson and coauthors pages two and three specify one pseudoline per pair and unique crossings. Theorem eight gives the cycle specific certificate using candidate blockers and five conditions. Its finite assignment has polynomial length.",
+      "definitions": "Proper injective curves meet exactly once and change complementary components across that point.",
+      "dependencies": "The matrix length is the square of the order. The bounded complement component and the boundary give the closed Jordan region.",
+      "hypotheses": "At least three vertices are required and all boundary cycle edges must be present.",
+      "nonvacuity": "Three noncollinear points joined along their three supporting lines give an explicit realization.",
+      "quantifiers": "One degree and verifier work for all valid inputs. The certificate may vary with the graph.",
+      "scope_and_credit": "Joseph O’Rourke and Ileana Streinu established NP membership for recognizing vertex visibility graphs of pseudo-polygons in 1997. Matt Gibson, Erik Krohn and Qing Wang later gave a characterization by assigning candidate blockers to invisible pairs.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "A triangle is a valid complete graph and its boundary edges are visible by closed containment.",
+      "clause": "visible",
+      "conclusion": "The published abstract of O’Rourke and Streinu explicitly concludes NP membership. Gibson and coauthors pages two and three specify one pseudoline per pair and unique crossings. Theorem eight gives the cycle specific certificate using candidate blockers and five conditions. Its finite assignment has polynomial length.",
+      "definitions": "The whole parameter interval between the two endpoints must stay inside.",
+      "dependencies": "The matrix length is the square of the order. The bounded complement component and the boundary give the closed Jordan region.",
+      "hypotheses": "At least three vertices are required and all boundary cycle edges must be present.",
+      "nonvacuity": "Three noncollinear points joined along their three supporting lines give an explicit realization.",
+      "quantifiers": "One degree and verifier work for all valid inputs. The certificate may vary with the graph.",
+      "scope_and_credit": "Joseph O’Rourke and Ileana Streinu established NP membership for recognizing vertex visibility graphs of pseudo-polygons in 1997. Matt Gibson, Erik Krohn and Qing Wang later gave a characterization by assigning candidate blockers to invisible pairs.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "A triangle is a valid complete graph and its boundary edges are visible by closed containment.",
+      "clause": "existence",
+      "conclusion": "The published abstract of O’Rourke and Streinu explicitly concludes NP membership. Gibson and coauthors pages two and three specify one pseudoline per pair and unique crossings. Theorem eight gives the cycle specific certificate using candidate blockers and five conditions. Its finite assignment has polynomial length.",
+      "definitions": "All selected curves realize one common configuration with the supplied cyclic boundary.",
+      "dependencies": "The matrix length is the square of the order. The bounded complement component and the boundary give the closed Jordan region.",
+      "hypotheses": "At least three vertices are required and all boundary cycle edges must be present.",
+      "nonvacuity": "Three noncollinear points joined along their three supporting lines give an explicit realization.",
+      "quantifiers": "One degree and verifier work for all valid inputs. The certificate may vary with the graph.",
+      "scope_and_credit": "Joseph O’Rourke and Ileana Streinu established NP membership for recognizing vertex visibility graphs of pseudo-polygons in 1997. Matt Gibson, Erik Krohn and Qing Wang later gave a characterization by assigning candidate blockers to invisible pairs.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "A triangle is a valid complete graph and its boundary edges are visible by closed containment.",
+      "clause": "verification",
+      "conclusion": "The published abstract of O’Rourke and Streinu explicitly concludes NP membership. Gibson and coauthors pages two and three specify one pseudoline per pair and unique crossings. Theorem eight gives the cycle specific certificate using candidate blockers and five conditions. Its finite assignment has polynomial length.",
+      "definitions": "The single polynomial time machine uses an unambiguous separator between the two lists.",
+      "dependencies": "The matrix length is the square of the order. The bounded complement component and the boundary give the closed Jordan region.",
+      "hypotheses": "At least three vertices are required and all boundary cycle edges must be present.",
+      "nonvacuity": "Three noncollinear points joined along their three supporting lines give an explicit realization.",
+      "quantifiers": "One degree and verifier work for all valid inputs. The certificate may vary with the graph.",
+      "scope_and_credit": "Joseph O’Rourke and Ileana Streinu established NP membership for recognizing vertex visibility graphs of pseudo-polygons in 1997. Matt Gibson, Erik Krohn and Qing Wang later gave a characterization by assigning candidate blockers to invisible pairs.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "cea5271e006c21e4e4596d5ddf3ae0bf018d23bab3ecb7cecf378e95780e5f85",
+  "repository": "lean4human/L4H-20261216-075918-7CFC-CertificatesForPseudopolygonVisibilityGraphs",
+  "reviewer_operation": "site-review-WBIP79dVjAZ-oDx_FM-Hxlw__5Dd7B4e8ae2PiktmJU",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "The published abstract of O’Rourke and Streinu explicitly concludes NP membership. Gibson and coauthors pages two and three specify one pseudoline per pair and unique crossings. Theorem eight gives the cycle specific certificate using candidate blockers and five conditions. Its finite assignment has polynomial length.",
+  "source_digest": "4d1e312d3d57f5c67bfdfee4cc70978af50f80d9fb7a64abbcfd3df5fc78ca74",
+  "target_id": "proposition"
+}
