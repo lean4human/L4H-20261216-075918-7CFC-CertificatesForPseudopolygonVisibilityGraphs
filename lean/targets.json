@@ -12,19 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "written-result",
-      "state": "preparing",
-      "target_digest": "26992f5ac51c601514ccc12ebf9a2b062c76d6f133f8660b8f44402d8a6ce03f",
-      "source": {
-        "revision": "f7a6a6427f5bf91bb8a91998f900ebd10f6f4cf0",
-        "path": "README.md",
-        "sha256": "4d1e312d3d57f5c67bfdfee4cc70978af50f80d9fb7a64abbcfd3df5fc78ca74",
-        "authors": [
-          "Joseph O’Rourke",
-          "Ileana Streinu"
-        ],
-        "locator": "Problem 17, Partial and Related Results, membership in NP for pseudo-polygons",
-        "prior_credit": "Joseph O’Rourke and Ileana Streinu established NP membership for recognizing vertex visibility graphs of pseudo-polygons in 1997. Matt Gibson, Erik Krohn and Qing Wang later gave a characterization by assigning candidate blockers to invisible pairs."
-      },
       "reading": {
         "en": {
           "statement": "Does recognition of vertex visibility graphs of pseudo-polygons with a prescribed Hamiltonian boundary cycle belong to $\\mathrm{NP}$? That is, do exactly the realizable inputs admit a binary certificate of polynomial length accepted by a fixed deterministic polynomial time verifier?",
@@ -36,7 +23,44 @@
           "title": "伪多边形顶点可见图识别的证书",
           "value": "本题要求用有限证书验证可实现性，验证程序无需构造平面曲线。"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "At a shared vertex several pseudolines may concur. Each individual pair must cross. Points on the boundary count as inside.",
+        "correspondence": {
+          "conclusion": "Certificate existence is equivalent to realization. The time and length bounds are uniform.",
+          "correspondence": "The curve data only define membership. Parameter intervals give boundary and visibility arcs. The verifier quantifies over Boolean strings of length at most a fixed power of the matrix length plus two.",
+          "definitions": "Each line pair has a unique common point. One sample on each side of the crossing parameter must lie in different components off the other line. Each half of the parameter line is connected and misses the other line, so this test enforces crossing.",
+          "hypotheses": "A proper injective continuous real line in the plane separates it. After reparameterizing, the marked pair has parameters zero and one.",
+          "reviewer": "site-review-WBIP79dVjAZ-oDx_FM-Hxlw__5Dd7B4e8ae2PiktmJU",
+          "scope": "The word for the matrix and the witness have an explicit separator. No coordinates are inputs to the machine.",
+          "source_statement": "Does recognition of vertex visibility graphs of pseudo-polygons with a prescribed Hamiltonian boundary cycle belong to $\\mathrm{NP}$? That is, do exactly the realizable inputs admit a binary certificate of polynomial length accepted by a fixed deterministic polynomial time verifier?"
+        },
+        "dependencies": "Continuous curves in the real plane, connected components and uniform polynomial time verification.",
+        "domains": "Finite graph adjacency matrices in cycle order, and arbitrary finite bit strings as potential certificates.",
+        "evidence": {
+          "audit_sha256": "70950ce2f48a84aa13ceb968fd9f647a547d9049810df9f5efe54aa0e8ab2b71",
+          "owner_pull_request": 1,
+          "proposal_sha256": "cea5271e006c21e4e4596d5ddf3ae0bf018d23bab3ecb7cecf378e95780e5f85"
+        },
+        "nonvacuity": "Three noncollinear points with their three ordinary lines realize the triangle.",
+        "preparer": "site-publication-f7a6a6427f5bf91bb8a91998f900ebd10f6f4cf0",
+        "reviewer": "site-review-WBIP79dVjAZ-oDx_FM-Hxlw__5Dd7B4e8ae2PiktmJU",
+        "source_sha256": "4d1e312d3d57f5c67bfdfee4cc70978af50f80d9fb7a64abbcfd3df5fc78ca74",
+        "target_digest": "26992f5ac51c601514ccc12ebf9a2b062c76d6f133f8660b8f44402d8a6ce03f"
+      },
+      "source": {
+        "authors": [
+          "Joseph O’Rourke",
+          "Ileana Streinu"
+        ],
+        "locator": "Problem 17, Partial and Related Results, membership in NP for pseudo-polygons",
+        "path": "README.md",
+        "prior_credit": "Joseph O’Rourke and Ileana Streinu established NP membership for recognizing vertex visibility graphs of pseudo-polygons in 1997. Matt Gibson, Erik Krohn and Qing Wang later gave a characterization by assigning candidate blockers to invisible pairs.",
+        "revision": "f7a6a6427f5bf91bb8a91998f900ebd10f6f4cf0",
+        "sha256": "4d1e312d3d57f5c67bfdfee4cc70978af50f80d9fb7a64abbcfd3df5fc78ca74"
+      },
+      "state": "ready",
+      "target_digest": "26992f5ac51c601514ccc12ebf9a2b062c76d6f133f8660b8f44402d8a6ce03f"
     }
   }
 }
