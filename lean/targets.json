@@ -9,5 +9,34 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261216-075918-7CFC-CertificatesForPseudopolygonVisibilityGraphs",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "state": "preparing",
+      "target_digest": "26992f5ac51c601514ccc12ebf9a2b062c76d6f133f8660b8f44402d8a6ce03f",
+      "source": {
+        "revision": "f7a6a6427f5bf91bb8a91998f900ebd10f6f4cf0",
+        "path": "README.md",
+        "sha256": "4d1e312d3d57f5c67bfdfee4cc70978af50f80d9fb7a64abbcfd3df5fc78ca74",
+        "authors": [
+          "Joseph O’Rourke",
+          "Ileana Streinu"
+        ],
+        "locator": "Problem 17, Partial and Related Results, membership in NP for pseudo-polygons",
+        "prior_credit": "Joseph O’Rourke and Ileana Streinu established NP membership for recognizing vertex visibility graphs of pseudo-polygons in 1997. Matt Gibson, Erik Krohn and Qing Wang later gave a characterization by assigning candidate blockers to invisible pairs."
+      },
+      "reading": {
+        "en": {
+          "statement": "Does recognition of vertex visibility graphs of pseudo-polygons with a prescribed Hamiltonian boundary cycle belong to $\\mathrm{NP}$? That is, do exactly the realizable inputs admit a binary certificate of polynomial length accepted by a fixed deterministic polynomial time verifier?",
+          "title": "Certificates for recognizing visibility graphs of pseudo-polygons",
+          "value": "The statement separates finite verification of a combinatorial witness from constructing curves in the plane."
+        },
+        "zh": {
+          "statement": "给定哈密顿边界回路的伪多边形顶点可见图识别是否属于 $\\mathrm{NP}$？即能否用一个固定的确定性多项式时间验证程序，使恰好所有可实现的输入都存在会被接受的多项式长度二进制证书？",
+          "title": "伪多边形顶点可见图识别的证书",
+          "value": "本题要求用有限证书验证可实现性，验证程序无需构造平面曲线。"
+        }
+      }
+    }
+  }
 }
