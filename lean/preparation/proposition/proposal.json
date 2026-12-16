@@ -1,0 +1,94 @@
+{
+  "clauses": [
+    {
+      "excerpt": "pseudo-polygon",
+      "id": "model",
+      "lean_fragment": "arrangement17 p f",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "visibility",
+      "id": "visible",
+      "lean_fragment": "g i j = true ↔ ∀ z ∈ arc i j, inside17 wall z",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "NP",
+      "id": "existence",
+      "lean_fragment": "w.length ≤ ((encode17 x).length+2)^d",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "NP",
+      "id": "verification",
+      "lean_fragment": "Turing.TM2ComputableInPolyTime pack17",
+      "source": "README.md"
+    }
+  ],
+  "environment": {
+    "lean_toolchain": "leanprover/lean4:v4.35.0",
+    "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679"
+  },
+  "kind": "written-result",
+  "producer_operation": "site-publication-f7a6a6427f5bf91bb8a91998f900ebd10f6f4cf0",
+  "reading": {
+    "en": {
+      "contribution": "The statement separates finite verification of a combinatorial witness from constructing curves in the plane.",
+      "credit": "Joseph O’Rourke and Ileana Streinu established NP membership for recognizing vertex visibility graphs of pseudo-polygons in 1997. Matt Gibson, Erik Krohn and Qing Wang later gave a characterization by assigning candidate blockers to invisible pairs.",
+      "motivation": "Allowing curved pseudolines changes which configurations can be realized. A certificate can encode vertex choices for invisible pairs.",
+      "statement": "Does recognition of vertex visibility graphs of pseudo-polygons with a prescribed Hamiltonian boundary cycle belong to $\\mathrm{NP}$? That is, do exactly the realizable inputs admit a binary certificate of polynomial length accepted by a fixed deterministic polynomial time verifier?",
+      "title": "Certificates for recognizing visibility graphs of pseudo-polygons"
+    },
+    "zh": {
+      "contribution": "本题要求用有限证书验证可实现性，验证程序无需构造平面曲线。",
+      "credit": "Joseph O’Rourke 和 Ileana Streinu 于 1997 年证明伪多边形顶点可见图识别属于 NP。Matt Gibson、Erik Krohn 和 Qing Wang 后来通过给不可见顶点对指定候选阻挡点，给出了另一种刻画。",
+      "motivation": "允许曲线会改变可实现的构型。可以为每个不可见的有序顶点对记录一个阻挡顶点。",
+      "statement": "给定哈密顿边界回路的伪多边形顶点可见图识别是否属于 $\\mathrm{NP}$？即能否用一个固定的确定性多项式时间验证程序，使恰好所有可实现的输入都存在会被接受的多项式长度二进制证书？",
+      "title": "伪多边形顶点可见图识别的证书"
+    }
+  },
+  "repository": "lean4human/L4H-20261216-075918-7CFC-CertificatesForPseudopolygonVisibilityGraphs",
+  "review_scope": {
+    "boundary_cases": "At a shared vertex several pseudolines may concur. Each individual pair must cross. Points on the boundary count as inside.",
+    "correspondence": {
+      "conclusion": "Certificate existence is equivalent to realization. The time and length bounds are uniform.",
+      "correspondence": "The curve data only define membership. Parameter intervals give boundary and visibility arcs. The verifier quantifies over Boolean strings of length at most a fixed power of the matrix length plus two.",
+      "definitions": "Each line pair has a unique common point. One sample on each side of the crossing parameter must lie in different components off the other line. Each half of the parameter line is connected and misses the other line, so this test enforces crossing.",
+      "hypotheses": "A proper injective continuous real line in the plane separates it. After reparameterizing, the marked pair has parameters zero and one.",
+      "reviewer": "site-review-WBIP79dVjAZ-oDx_FM-Hxlw__5Dd7B4e8ae2PiktmJU",
+      "scope": "The word for the matrix and the witness have an explicit separator. No coordinates are inputs to the machine.",
+      "source_statement": "Does recognition of vertex visibility graphs of pseudo-polygons with a prescribed Hamiltonian boundary cycle belong to $\\mathrm{NP}$? That is, do exactly the realizable inputs admit a binary certificate of polynomial length accepted by a fixed deterministic polynomial time verifier?"
+    },
+    "dependencies": "Continuous curves in the real plane, connected components and uniform polynomial time verification.",
+    "domains": "Finite graph adjacency matrices in cycle order, and arbitrary finite bit strings as potential certificates.",
+    "nonvacuity": "Three noncollinear points with their three ordinary lines realize the triangle.",
+    "preparer": "site-publication-f7a6a6427f5bf91bb8a91998f900ebd10f6f4cf0",
+    "reviewer": "site-review-WBIP79dVjAZ-oDx_FM-Hxlw__5Dd7B4e8ae2PiktmJU",
+    "source_sha256": "4d1e312d3d57f5c67bfdfee4cc70978af50f80d9fb7a64abbcfd3df5fc78ca74",
+    "target_digest": "26992f5ac51c601514ccc12ebf9a2b062c76d6f133f8660b8f44402d8a6ce03f"
+  },
+  "schema": "mathesis.paper-target-proposal.v1",
+  "source": {
+    "authors": [
+      "Joseph O’Rourke",
+      "Ileana Streinu"
+    ],
+    "locator": "Problem 17, Partial and Related Results, membership in NP for pseudo-polygons",
+    "path": "README.md",
+    "prior_credit": "Joseph O’Rourke and Ileana Streinu established NP membership for recognizing vertex visibility graphs of pseudo-polygons in 1997. Matt Gibson, Erik Krohn and Qing Wang later gave a characterization by assigning candidate blockers to invisible pairs.",
+    "revision": "f7a6a6427f5bf91bb8a91998f900ebd10f6f4cf0",
+    "sha256": "4d1e312d3d57f5c67bfdfee4cc70978af50f80d9fb7a64abbcfd3df5fc78ca74"
+  },
+  "source_digest": "4d1e312d3d57f5c67bfdfee4cc70978af50f80d9fb7a64abbcfd3df5fc78ca74",
+  "sources": {
+    "README.md": {
+      "sha256": "4d1e312d3d57f5c67bfdfee4cc70978af50f80d9fb7a64abbcfd3df5fc78ca74"
+    }
+  },
+  "target": {
+    "lean": "import Mathlib.Computability.TuringMachine.Computable\nimport Mathlib.Topology.Instances.Real.Lemmas\nimport Mathlib.Topology.Connected.Basic\n\nabbrev Pt17 := ℝ × ℝ\nabbrev Curve17 := ℝ → Pt17\nabbrev Graph17 (n : ℕ) := Fin n → Fin n → Bool\nabbrev Input17 := (n : ℕ) × Graph17 n\n\ndef encode17 (x : Input17) : List Bool :=\n  (List.ofFn fun i => List.ofFn (x.2 i)).flatten\n\ndef next17 {n : ℕ} (i : Fin n) : Fin n :=\n  ⟨(i.val + 1) % n, Nat.mod_lt _ (Nat.lt_of_le_of_lt (Nat.zero_le _) i.isLt)⟩\n\ndef inputOK17 {n : ℕ} (g : Graph17 n) : Prop :=\n  3 ≤ n ∧ (∀ i j, g i j = g j i) ∧ (∀ i, g i i = false) ∧\n  ∀ i, g i (next17 i) = true\n\ndef inside17 (wall : Set Pt17) (z : Pt17) : Prop :=\n  z ∈ wall ∨ ∃ r : ℝ, ∀ w ∈ connectedComponentIn wallᶜ z,\n    |w.1| ≤ r ∧ |w.2| ≤ r\n\ndef realizes17 {n : ℕ} (g : Graph17 n) (p : Fin n → Pt17)\n    (arc : Fin n → Fin n → Set Pt17) : Prop :=\n  let e := fun i => arc i (next17 i)\n  let wall := {z | ∃ i, z ∈ e i}\n  Function.Injective p ∧\n  (∀ i j, i ≠ j → ∀ z, z ∈ e i → z ∈ e j →\n    (next17 i = j ∧ z = p j) ∨ (next17 j = i ∧ z = p i)) ∧\n  ∀ i j, i ≠ j → (g i j = true ↔ ∀ z ∈ arc i j, inside17 wall z)\n\ndef proper17 (l : Curve17) : Prop :=\n  Continuous l ∧ Function.Injective l ∧\n  ∀ r : ℝ, ∃ b : ℝ, ∀ t : ℝ, |t| > b → |(l t).1| > r ∨ |(l t).2| > r\n\ndef cross17 (l m : Curve17) : Prop :=\n  ∃ t : ℝ, l t ∈ Set.range m ∧ (∀ u, l u ∈ Set.range m → u = t) ∧\n    l (t+1) ∉ connectedComponentIn (Set.range m)ᶜ (l (t-1))\n\ndef arrangement17 {n : ℕ} (p : Fin n → Pt17) (f : Fin n → Fin n → Curve17) : Prop :=\n  (∀ i j, i < j → proper17 (f i j) ∧ f i j 0 = p i ∧ f i j 1 = p j ∧\n    ∀ k, p k ∈ Set.range (f i j) → k = i ∨ k = j) ∧\n  ∀ i j k l, i < j → k < l → (i,j) ≠ (k,l) → cross17 (f i j) (f k l)\n\ndef pseudo17 {n : ℕ} (g : Graph17 n) : Prop :=\n  ∃ (p : Fin n → Pt17) (f : Fin n → Fin n → Curve17),\n    arrangement17 p f ∧\n    realizes17 g p (fun i j => f (min i j) (max i j) '' Set.Icc (0 : ℝ) 1)\n\ndef pack17 (t : Input17 × List Bool) : List (Option Bool) :=\n  (encode17 t.1).map some ++ [none] ++ t.2.map some\n\ndef wishpool_target_prop : Prop :=\n  ∃ (d : ℕ) (V : Input17 × List Bool → Bool),\n    Nonempty (Turing.TM2ComputableInPolyTime pack17 (fun b : Bool => [b]) V) ∧\n    ∀ x : Input17, inputOK17 x.2 →\n      (pseudo17 x.2 ↔ ∃ w : List Bool, w.length ≤ ((encode17 x).length+2)^d ∧ V (x,w) = true)",
+    "state": "preparing",
+    "target_digest": "26992f5ac51c601514ccc12ebf9a2b062c76d6f133f8660b8f44402d8a6ce03f"
+  },
+  "target_id": "proposition"
+}
